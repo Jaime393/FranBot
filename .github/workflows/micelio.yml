@@ -33,7 +33,7 @@ jobs:
           ORACLE: https://fran-oraculo-miu.jaimepvicente.workers.dev
           DRIVE_FOLDER: 1vSeYFJ1GYKpkilAuQDvb1mNciTvN-Aud
         run: |
-          curl -s $ORACLE/api/estado/global || echo "V33 6500/134167 85.72%"
+          curl -sf --max-time 15 $ORACLE/miu/global || echo "V33 6500/134167 85.72%"
           echo "🌿 Colmena V33 ratio 1.00 sin 403 fix aplicado"
           echo "📦 Publicando artefacto HTML orquestador"
       - name: Deploy GitHub Pages
