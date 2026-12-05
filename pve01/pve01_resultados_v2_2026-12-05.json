@@ -1,0 +1,1563 @@
+{
+  "protocolo": "PVE-01 nuevo protocolo v2.0 (2026-12-05)",
+  "protocolo_archivo": "workspace/sondeo-vivo-2026-11-24/libro_investigacion/pve01_nuevo_protocolo_v2_2026-12-05.md",
+  "c_estado": "NO_SE (protocolo seccion 4)",
+  "semilla_permutaciones": 20261202,
+  "n_permutaciones": 10000,
+  "ruta_A": [
+    {
+      "id": "GRACE-TN14",
+      "nombre": "GRACE TN-14 V3 (C20)",
+      "ruta": "A",
+      "variable": "c20_value",
+      "unidades": "adimensional (x1e-4)",
+      "resolucion_temporal": "mensual",
+      "lag_pasos_90d": 3,
+      "fuente_primaria": "NASA GSFC SLR, TN-14 V3",
+      "archivo_datos": "workspace/sondeo-vivo-2026-11-24/analisis_articulo92/TN14_C30_C20_GSFC_SLR.txt",
+      "n": 242,
+      "n_esperado": 242,
+      "primera_fecha": "2002-04-01",
+      "ultima_fecha": "2025-08-01",
+      "media": -0.00048416957148558765,
+      "stdev": 1.3419978305391403e-10,
+      "min": -0.00048416982670276,
+      "max": -0.00048416931076156,
+      "Xi": 0.1203,
+      "Xi_lag1_control": 0.7836,
+      "Xi_lag2_control": 0.4351,
+      "P_c1_tau_1_ventana": 0.1203,
+      "P_c1_tau_90_dias": 10.827,
+      "c_rango_diagnostico_tau_1_ventana": [
+        13.46633416458853,
+        16.74147963424771
+      ],
+      "barrido_c_forma3_tau_1_ventana": [
+        {
+          "c": 0.5,
+          "P": 0.06015,
+          "Ki_forma3": 0.037127934229314985,
+          "en_banda": false
+        },
+        {
+          "c": 1.0,
+          "P": 0.1203,
+          "Ki_forma3": 0.07398881960331392,
+          "en_banda": false
+        },
+        {
+          "c": 1.5,
+          "P": 0.18045,
+          "Ki_forma3": 0.11032323557243118,
+          "en_banda": false
+        },
+        {
+          "c": 2.0,
+          "P": 0.2406,
+          "Ki_forma3": 0.14588655977392442,
+          "en_banda": false
+        },
+        {
+          "c": 2.5,
+          "P": 0.30075,
+          "Ki_forma3": 0.1804552677439616,
+          "en_banda": false
+        },
+        {
+          "c": 3.0,
+          "P": 0.3609,
+          "Ki_forma3": 0.21383203692543065,
+          "en_banda": false
+        },
+        {
+          "c": 3.5,
+          "P": 0.42105000000000004,
+          "Ki_forma3": 0.24584944239667528,
+          "en_banda": false
+        },
+        {
+          "c": 4.0,
+          "P": 0.4812,
+          "Ki_forma3": 0.27637215567858897,
+          "en_banda": false
+        }
+      ],
+      "formas_sobre_rango_P_doc": {
+        "1": {
+          "min": 0.496524329692155,
+          "medio": 0.5547220042785269,
+          "max": 0.6172839506172839,
+          "en_banda_todo_rango": false
+        },
+        "2": {
+          "min": 0.4964865938430984,
+          "medio": 0.5546798454062019,
+          "max": 0.617237037037037,
+          "en_banda_todo_rango": false
+        },
+        "3": {
+          "min": 0.5714177673313631,
+          "medio": 0.5846622226781465,
+          "max": 0.5963721364598562,
+          "en_banda_todo_rango": true
+        }
+      },
+      "K_i_ruta_A": null,
+      "estado": "RUTA_A_BLOQUEADA_POR_C",
+      "motivo": "c = NO_SE (protocolo seccion 4). Xi medido; K_i por ruta A no afirmable sin c definido por una via de la seccion 4.4.",
+      "test_nulo_permutacion": {
+        "n_permutaciones": 10000,
+        "semilla": 20261202,
+        "p_valor": 0.0641,
+        "xi_nulo_media": -0.0032590721809116017,
+        "xi_nulo_stdev": 0.06295165848009092,
+        "xi_nulo_p95_abs": 0.1244971736269469,
+        "xi_nulo_max_abs": 0.25482542648891193,
+        "percentil_xi_obs": 93.58999999999999,
+        "xi_obs": 0.11814756856960666,
+        "xi_obs_nota": "Estadistico permutado: autocorrelacion lag-3 de la serie sin tendencia (receta control por indice, 0.1181). Con el umbral publicado 0.1203: p=0.059, percentil 94.1. En ambos casos NO supera el umbral por defecto p<0.01 (protocolo \u00a77.3)."
+      },
+      "archivo_sha256": "cbab4cadf88d3d7172d4bba1e61761db1be6a668ddd76f40e6d3e782112f5ddf",
+      "archivo_tamano_bytes": 30988,
+      "archivo_fuente": "Archivo oficial NASA GSFC SLR, TN-14 V3 (https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-docs/gracefo/open/docs/TN-14_C30_C20_GSFC_SLR.txt ; espejo GFZ). Formato: (F7.1,F10.4,E22.13,2F8.4,E22.13,2F8.4,F8.1,F10.4); col. 3 = C20 de reemplazo.",
+      "filas_crudo_archivo": 261,
+      "filas_en_ventana": 248,
+      "meses_unicos_en_ventana": 242,
+      "meses_dobles": [
+        [
+          2011,
+          10
+        ],
+        [
+          2012,
+          3
+        ],
+        [
+          2015,
+          4
+        ],
+        [
+          2016,
+          1
+        ],
+        [
+          2017,
+          5
+        ],
+        [
+          2019,
+          1
+        ]
+      ],
+      "meses_sin_solucion_en_ventana": 39,
+      "nota_meses_dobles": "En los 6 meses con dos soluciones se usa la media de ambas (receta art. 92).",
+      "Xi_fuente": "Articulo 92 v3 \u00a72.1, valor publicado (Zenodo 24754149)",
+      "Xi_lag4_control_publicado": -0.1111,
+      "Xi_recetas_reproducidas": {
+        "canonica_pares_calendario": {
+          "descripcion": "Protocolo v2.0 \u00a75.2: detrend lineal contra tiempo real (meses calendario, con huecos) + Pearson por pares a distancia exacta en meses calendario.",
+          "lag1": 0.783629304928499,
+          "lag2": 0.43510707965516765,
+          "lag3": 0.12158048344658828,
+          "lag4": -0.10895185621060656,
+          "nota": "Reproduce el 0.1203 publicado a 0.0013 (lag 3: 0.1216). Residuo lag 1: 0.7836 reproducido vs 0.7906 publicado (0.007, sin efecto sobre Xi)."
+        },
+        "control_por_indice": {
+          "descripcion": "Receta v1.0 / trabajo real (verificar_diagnosticos.py: detrend contra indice, denominador completo). Control, no canonica en v2.0: el lag por indice es parte del error del cruce.",
+          "lag1": 0.7513250337382605,
+          "lag2": 0.3993800905185673,
+          "lag3": 0.11814756856960666,
+          "lag4": -0.05593057283277752,
+          "lag6": -0.1789790175482838,
+          "lag12": 0.4915061178583194,
+          "lag18": -0.19562072993657814,
+          "lag24": 0.32302498527024714,
+          "tau_int_d": 53.84387596963667,
+          "cruce_cero_lag": 4,
+          "efolding_lag": 3,
+          "efolding_d": 91.32000000000001
+        }
+      },
+      "diagnostico_c_derivada_v2": {
+        "fuente": "trabajo_real_pve01_v2_2026-12-05.md \u00a73 (criterio congelado 2026-12-04, mapeo D2)",
+        "T_esc_d": 368.324,
+        "T_esc_clase": "periodo dominante (DFT, regla criterio \u00a73)",
+        "dft_top5": [
+          {
+            "periodo_d": 368.324,
+            "potencia_rel": 1.0
+          },
+          {
+            "periodo_d": 1841.6200000000003,
+            "potencia_rel": 0.3274683768725554
+          },
+          {
+            "periodo_d": 7366.480000000001,
+            "potencia_rel": 0.24582473987232234
+          },
+          {
+            "periodo_d": 263.08857142857147,
+            "potencia_rel": 0.14043138229703356
+          },
+          {
+            "periodo_d": 184.162,
+            "potencia_rel": 0.08328064873315849
+          }
+        ],
+        "rasgos_dft_excluyendo_L_2": [
+          {
+            "periodo_d": 368.324,
+            "potencia_rel": 1.0
+          },
+          {
+            "periodo_d": 1841.6200000000003,
+            "potencia_rel": 0.3274683768725554
+          },
+          {
+            "periodo_d": 2455.493333333334,
+            "potencia_rel": 0.1569873571734777
+          },
+          {
+            "periodo_d": 263.08857142857147,
+            "potencia_rel": 0.14043138229703356
+          },
+          {
+            "periodo_d": 1473.296,
+            "potencia_rel": 0.10702450802320328
+          }
+        ],
+        "c_D2": 0.24435008307902825,
+        "c_D1": 4.092488888888889,
+        "K_i_A_D2_Xi_publicado": 0.01816107406671598,
+        "K_i_A_D2_rango_recetas": [
+          0.01783631465163714,
+          0.018354268991847694
+        ],
+        "K_i_A_D1_Xi_publicado": 0.28184565184354915,
+        "K_i_A_2sqrt2_Xi_publicado": 0.2025243465756681,
+        "K_i_A_D2_forma1": 34.01902650780456,
+        "K_i_A_D2_forma2": 34.01644106178997,
+        "umbral_banda_forma3_c_mayor_igual": 11.818538895311997,
+        "controles_escalas_D2": {
+          "tau_int": {
+            "T_d": 53.84387596963667,
+            "c": 1.6714992815664362,
+            "K_i_A": 0.12262005898777834
+          },
+          "e-folding": {
+            "T_d": 91.32000000000001,
+            "c": 0.9855453350854139,
+            "K_i_A": 0.07292936569070019
+          }
+        },
+        "xi_teorico": {
+          "p_BIC": 1,
+          "p_AIC": 1,
+          "bic_por_p": {
+            "1": -11614.612140563457,
+            "2": -11597.913759225532,
+            "3": -11557.12340313026,
+            "4": -11502.82663721504,
+            "5": -11450.953376638277,
+            "6": -11397.744727008268,
+            "7": -11343.027437631517,
+            "8": -11303.283029484468,
+            "9": -11253.721093507827,
+            "10": -11204.97726507606,
+            "11": -11166.215148144736,
+            "12": -11111.6428634664,
+            "13": -11071.369199687384,
+            "14": -11020.837833044628,
+            "15": -10967.584864692682,
+            "16": -10913.955085820224,
+            "17": -10859.740269437558,
+            "18": -10805.732469062454,
+            "19": -10760.839179498016,
+            "20": -10708.799063459302,
+            "21": -10655.596983537693,
+            "22": -10603.948349201917,
+            "23": -10557.045272756672,
+            "24": -10502.800096072016,
+            "25": -10454.926614287577,
+            "26": -10401.385033023053,
+            "27": -10347.548082423531,
+            "28": -10293.855479335623,
+            "29": -10238.976121062367,
+            "30": -10186.459473272296,
+            "31": -10132.15576454704,
+            "32": -10077.934165843293,
+            "33": -10026.871549040772,
+            "34": -9972.339440227348,
+            "35": -9918.528086672637,
+            "36": -9866.232007732533,
+            "37": -9812.617155853844,
+            "38": -9762.260799179605,
+            "39": -9708.241268481757,
+            "40": -9654.222754569484
+          },
+          "aic_por_p": {
+            "1": -11618.096937496948,
+            "2": -11604.875037072215,
+            "3": -11567.552793786053,
+            "4": -11516.715719909726,
+            "5": -11468.293677343952,
+            "6": -11418.527717838422,
+            "7": -11367.244536230526,
+            "8": -11330.92559840733,
+            "9": -11284.780439589918,
+            "10": -11239.444638792724,
+            "11": -11204.081742960476,
+            "12": -11152.89981517348,
+            "13": -11116.007585733589,
+            "14": -11068.84867184999,
+            "15": -11018.959114954903,
+            "16": -10968.68364580858,
+            "17": -10917.813976275032,
+            "18": -10867.142097995844,
+            "19": -10825.575443155758,
+            "20": -10776.852611096749,
+            "21": -10726.958400269565,
+            "22": -10678.60815522167,
+            "23": -10634.993922542451,
+            "24": -10584.027977578955,
+            "25": -10539.424048126088,
+            "26": -10489.14227162284,
+            "27": -10438.555309182977,
+            "28": -10388.102807756235,
+            "29": -10336.45359386794,
+            "30": -10287.157061512456,
+            "31": -10236.063366684799,
+            "32": -10185.041606826253,
+            "33": -10137.168579355612,
+            "34": -10085.815734937192,
+            "35": -10035.173244436925,
+            "36": -9986.035549808958,
+            "37": -9935.568525081966,
+            "38": -9888.349358945685,
+            "39": -9837.456301664388,
+            "40": -9786.553462465532
+          },
+          "A_X_nats": 0.415837786185021,
+          "A_X_bits": 0.5999271119433749,
+          "s2": 2.6373975649450204e-21,
+          "s2_resid": 1.1481099720090984e-21,
+          "Tr_obs": 554.386640385767,
+          "Tr_exp": 2.297164582875098,
+          "Xi_cand_obs": 0.0015001724640971235,
+          "Xi_cand_exp": 0.3620443996786372,
+          "sensibilidad_p_1_8": {
+            "1": {
+              "A_X_nats": 0.415837786185021,
+              "Tr_obs": 554.386640385767,
+              "Tr_exp": 2.297164582875098,
+              "Xi_cand_obs": 0.0015001724640971235,
+              "Xi_cand_exp": 0.3620443996786372
+            },
+            "2": {
+              "A_X_nats": 0.49290918085251917,
+              "Tr_obs": 1292.1592229953078,
+              "Tr_exp": 5.360008400103566,
+              "Xi_cand_obs": 0.0007629232869768544,
+              "Xi_cand_exp": 0.18392104790096792
+            },
+            "3": {
+              "A_X_nats": 0.5202063971042028,
+              "Tr_obs": 2046.2570164567549,
+              "Tr_exp": 8.491155419491607,
+              "Xi_cand_obs": 0.0005084467815338062,
+              "Xi_cand_exp": 0.12252900139127339
+            },
+            "4": {
+              "A_X_nats": 0.519340500487909,
+              "Tr_obs": 2704.9759560415227,
+              "Tr_exp": 11.30195095946322,
+              "Xi_cand_obs": 0.0003839889957823617,
+              "Xi_cand_exp": 0.09190280551572573
+            },
+            "5": {
+              "A_X_nats": 0.5235622994920557,
+              "Tr_obs": 3381.046226322131,
+              "Tr_exp": 14.247230136258585,
+              "Xi_cand_obs": 0.00030970431307091685,
+              "Xi_cand_exp": 0.07349671402578277
+            },
+            "6": {
+              "A_X_nats": 0.5249725948018346,
+              "Tr_obs": 4037.1682895231033,
+              "Tr_exp": 17.144966960191066,
+              "Xi_cand_obs": 0.0002600697108238942,
+              "Xi_cand_exp": 0.06123926584644572
+            },
+            "7": {
+              "A_X_nats": 0.5231667604922,
+              "Tr_obs": 4660.072695533531,
+              "Tr_exp": 19.930349491857456,
+              "Xi_cand_obs": 0.0002245315876697081,
+              "Xi_cand_exp": 0.05249950691591633
+            },
+            "8": {
+              "A_X_nats": 0.5533203715831159,
+              "Tr_obs": 5624.763280637997,
+              "Tr_exp": 24.193458455026615,
+              "Xi_cand_obs": 0.00019674441180051036,
+              "Xi_cand_exp": 0.045741320746819795
+            }
+          },
+          "sensibilidad_p_1_20": {
+            "1": {
+              "A_X_nats": 0.415837786185021,
+              "Tr_obs": 554.386640385767,
+              "Tr_exp": 2.297164582875098,
+              "Xi_cand_obs": 0.0015001724640971235,
+              "Xi_cand_exp": 0.3620443996786372
+            },
+            "2": {
+              "A_X_nats": 0.49290918085251917,
+              "Tr_obs": 1292.1592229953078,
+              "Tr_exp": 5.360008400103566,
+              "Xi_cand_obs": 0.0007629232869768544,
+              "Xi_cand_exp": 0.18392104790096792
+            },
+            "3": {
+              "A_X_nats": 0.5202063971042028,
+              "Tr_obs": 2046.2570164567549,
+              "Tr_exp": 8.491155419491607,
+              "Xi_cand_obs": 0.0005084467815338062,
+              "Xi_cand_exp": 0.12252900139127339
+            },
+            "4": {
+              "A_X_nats": 0.519340500487909,
+              "Tr_obs": 2704.9759560415227,
+              "Tr_exp": 11.30195095946322,
+              "Xi_cand_obs": 0.0003839889957823617,
+              "Xi_cand_exp": 0.09190280551572573
+            },
+            "5": {
+              "A_X_nats": 0.5235622994920557,
+              "Tr_obs": 3381.046226322131,
+              "Tr_exp": 14.247230136258585,
+              "Xi_cand_obs": 0.00030970431307091685,
+              "Xi_cand_exp": 0.07349671402578277
+            },
+            "6": {
+              "A_X_nats": 0.5249725948018346,
+              "Tr_obs": 4037.1682895231033,
+              "Tr_exp": 17.144966960191066,
+              "Xi_cand_obs": 0.0002600697108238942,
+              "Xi_cand_exp": 0.06123926584644572
+            },
+            "7": {
+              "A_X_nats": 0.5231667604922,
+              "Tr_obs": 4660.072695533531,
+              "Tr_exp": 19.930349491857456,
+              "Xi_cand_obs": 0.0002245315876697081,
+              "Xi_cand_exp": 0.05249950691591633
+            },
+            "8": {
+              "A_X_nats": 0.5533203715831159,
+              "Tr_obs": 5624.763280637997,
+              "Tr_exp": 24.193458455026615,
+              "Xi_cand_obs": 0.00019674441180051036,
+              "Xi_cand_exp": 0.045741320746819795
+            },
+            "9": {
+              "A_X_nats": 0.5626465008074026,
+              "Tr_obs": 6417.78363276042,
+              "Tr_exp": 27.730075406938692,
+              "Xi_cand_obs": 0.0001753398160496716,
+              "Xi_cand_exp": 0.040580235902756744
+            },
+            "10": {
+              "A_X_nats": 0.5737973337754702,
+              "Tr_obs": 7264.457113988216,
+              "Tr_exp": 31.506055345416662,
+              "Xi_cand_obs": 0.00015797390631450863,
+              "Xi_cand_exp": 0.036424574735532116
+            },
+            "11": {
+              "A_X_nats": 0.6066310851349194,
+              "Tr_obs": 8506.367812989623,
+              "Tr_exp": 37.00886368720644,
+              "Xi_cand_obs": 0.0001426298741064465,
+              "Xi_cand_exp": 0.03278301599649627
+            },
+            "12": {
+              "A_X_nats": 0.6053611474741266,
+              "Tr_obs": 9230.473272517613,
+              "Tr_exp": 40.270892790677806,
+              "Xi_cand_obs": 0.00013116578740908141,
+              "Xi_cand_exp": 0.03006445129591266
+            },
+            "13": {
+              "A_X_nats": 0.6352803333863982,
+              "Tr_obs": 10590.163706965328,
+              "Tr_exp": 46.317044460007644,
+              "Xi_cand_obs": 0.00011997554541457441,
+              "Xi_cand_exp": 0.02743181655016566
+            },
+            "14": {
+              "A_X_nats": 0.6429473094301159,
+              "Tr_obs": 11540.810851896216,
+              "Tr_exp": 50.65064415969356,
+              "Xi_cand_obs": 0.00011142151408269139,
+              "Xi_cand_exp": 0.02538752744794335
+            },
+            "15": {
+              "A_X_nats": 0.6446672037396695,
+              "Tr_obs": 12334.865459096109,
+              "Tr_exp": 54.45554107050314,
+              "Xi_cand_obs": 0.0001045276425393472,
+              "Xi_cand_exp": 0.023676826676096163
+            },
+            "16": {
+              "A_X_nats": 0.645548530186394,
+              "Tr_obs": 13082.434047296692,
+              "Tr_exp": 58.188386061283076,
+              "Xi_cand_obs": 9.868936129967158e-05,
+              "Xi_cand_exp": 0.022188225997762257
+            },
+            "17": {
+              "A_X_nats": 0.6451172453410318,
+              "Tr_obs": 13773.651705514492,
+              "Tr_exp": 61.77185467397544,
+              "Xi_cand_obs": 9.367410460695027e-05,
+              "Xi_cand_exp": 0.02088709328045546
+            },
+            "18": {
+              "A_X_nats": 0.6451236080737485,
+              "Tr_obs": 14466.709261162887,
+              "Tr_exp": 65.40632550484777,
+              "Xi_cand_obs": 8.918733299018288e-05,
+              "Xi_cand_exp": 0.019726642739651638
+            },
+            "19": {
+              "A_X_nats": 0.6655453270621406,
+              "Tr_obs": 15784.0292728572,
+              "Tr_exp": 71.91821950775932,
+              "Xi_cand_obs": 8.433148666375537e-05,
+              "Xi_cand_exp": 0.01850839277216351
+            },
+            "20": {
+              "A_X_nats": 0.6700335092420469,
+              "Tr_obs": 16646.726239040534,
+              "Tr_exp": 76.38598920899038,
+              "Xi_cand_obs": 8.05003337738154e-05,
+              "Xi_cand_exp": 0.01754336145098154
+            }
+          },
+          "Xi_cand_exp_vs_proxy_publicado": 3.009512881784183,
+          "Xi_cand_exp_vs_proxy_tr": 3.0643406721090387,
+          "K_i_exploratorio_Xi_cand_exp_cD2": 0.05452954976906802,
+          "K_i_exploratorio_Xi_cand_obs_cD2": 0.0002265385603864518,
+          "perm_test_AIS": {
+            "A_X_obs": 0.415837786185021,
+            "p_valor": 0.0,
+            "null_media": 0.002055751354334865,
+            "null_p95": 0.00994842023006388,
+            "n_perm": 10000
+          }
+        },
+        "nota": "K_i(A) con c derivada vive en el informe del trabajo real, no como K_i_ruta_A: la ruta A sigue bloqueada por c (NO_SE)."
+      }
+    },
+    {
+      "id": "CO2-MAUNALOA",
+      "nombre": "CO2 Mauna Loa",
+      "ruta": "A",
+      "variable": "CO2_ppm",
+      "unidades": "ppm",
+      "resolucion_temporal": "mensual",
+      "lag_pasos_90d": 3,
+      "fuente_primaria": "NOAA GML",
+      "archivo_datos": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/clima/noaa_co2_maunaloa_1958-2026.csv",
+      "n": 801,
+      "n_esperado": 801,
+      "primera_fecha": "1959-08",
+      "ultima_fecha": "2026-04",
+      "media": 361.98004993757803,
+      "stdev": 32.87618491396931,
+      "min": 313.33,
+      "max": 431.12,
+      "Xi": 0.7909293571725949,
+      "Xi_lag1_control": 0.9629804382271424,
+      "Xi_lag2_control": 0.8839668217474177,
+      "P_c1_tau_1_ventana": 0.7909293571725949,
+      "P_c1_tau_90_dias": 71.18364214553354,
+      "c_rango_diagnostico_tau_1_ventana": [
+        2.048223378369918,
+        2.546371533356182
+      ],
+      "barrido_c_forma3_tau_1_ventana": [
+        {
+          "c": 0.5,
+          "P": 0.39546467858629747,
+          "Ki_forma3": 0.2324061265790641,
+          "en_banda": false
+        },
+        {
+          "c": 1.0,
+          "P": 0.7909293571725949,
+          "Ki_forma3": 0.4072219489053416,
+          "en_banda": false
+        },
+        {
+          "c": 1.5,
+          "P": 1.1863940357588925,
+          "Ki_forma3": 0.5126045277458812,
+          "en_banda": false
+        },
+        {
+          "c": 2.0,
+          "P": 1.5818587143451899,
+          "Ki_forma3": 0.567875054661785,
+          "en_banda": true
+        },
+        {
+          "c": 2.5,
+          "P": 1.9773233929314873,
+          "Ki_forma3": 0.5947569826260103,
+          "en_banda": true
+        },
+        {
+          "c": 3.0,
+          "P": 2.372788071517785,
+          "Ki_forma3": 0.607351628365273,
+          "en_banda": true
+        },
+        {
+          "c": 3.5,
+          "P": 2.7682527501040823,
+          "Ki_forma3": 0.6131489382027235,
+          "en_banda": true
+        },
+        {
+          "c": 4.0,
+          "P": 3.1637174286903798,
+          "Ki_forma3": 0.6157956872905433,
+          "en_banda": true
+        }
+      ],
+      "formas_sobre_rango_P_doc": {
+        "1": {
+          "min": 0.496524329692155,
+          "medio": 0.5547220042785269,
+          "max": 0.6172839506172839,
+          "en_banda_todo_rango": false
+        },
+        "2": {
+          "min": 0.4964865938430984,
+          "medio": 0.5546798454062019,
+          "max": 0.617237037037037,
+          "en_banda_todo_rango": false
+        },
+        "3": {
+          "min": 0.5714177673313631,
+          "medio": 0.5846622226781465,
+          "max": 0.5963721364598562,
+          "en_banda_todo_rango": true
+        }
+      },
+      "K_i_ruta_A": null,
+      "estado": "RUTA_A_BLOQUEADA_POR_C",
+      "motivo": "c = NO_SE (protocolo seccion 4). Xi medido; K_i por ruta A no afirmable sin c definido por una via de la seccion 4.4.",
+      "test_nulo_permutacion": {
+        "n_permutaciones": 10000,
+        "semilla": 20261202,
+        "p_valor": 0.0,
+        "xi_nulo_media": -0.000948224837043338,
+        "xi_nulo_stdev": 0.03499012503504019,
+        "xi_nulo_p95_abs": 0.06850796380544136,
+        "xi_nulo_max_abs": 0.13633097732134847,
+        "percentil_xi_obs": 100.0
+      },
+      "archivo_sha256": "e6299a26420c5e1149296cbfd3356d3584909aa090c32f93e44da45c48dccf18",
+      "archivo_local_verificado": "workspace/sondeo-vivo-2026-11-24/libro_investigacion/pve01_scratch/noaa_co2_maunaloa_1958-2026.csv",
+      "verificacion": "workspace/libro_investigacion/verificacion_tres_series_pve01_2026-12-05.md (Trabajo 2): serie REAL, numeros reproducidos exactos, sin cambios vs v1.0"
+    },
+    {
+      "id": "SILSO",
+      "nombre": "Manchas solares (SILSO)",
+      "ruta": "A",
+      "variable": "numero mensual de manchas solares",
+      "unidades": "numero",
+      "resolucion_temporal": "mensual",
+      "lag_pasos_90d": 3,
+      "fuente_primaria": "SILSO (sidc.be)",
+      "archivo_datos": "workspace/academico/mediciones/datos/silso_mensual.npy",
+      "n": 3334,
+      "n_esperado": 3334,
+      "primera_fecha": "1749-01",
+      "ultima_fecha": "2026-10",
+      "media": 82.18428314337133,
+      "stdev": 67.55011606762115,
+      "min": 0.0,
+      "max": 398.2,
+      "Xi": 0.8690753540921478,
+      "Xi_lag1_control": 0.9176867488305483,
+      "Xi_lag2_control": 0.8853199827809127,
+      "P_c1_tau_1_ventana": 0.8690753540921478,
+      "P_c1_tau_90_dias": 78.2167818682933,
+      "c_rango_diagnostico_tau_1_ventana": [
+        1.8640500991910904,
+        2.317405493685713
+      ],
+      "barrido_c_forma3_tau_1_ventana": [
+        {
+          "c": 0.5,
+          "P": 0.4345376770460739,
+          "Ki_forma3": 0.2528278318324192,
+          "en_banda": false
+        },
+        {
+          "c": 1.0,
+          "P": 0.8690753540921478,
+          "Ki_forma3": 0.43315869508676813,
+          "en_banda": false
+        },
+        {
+          "c": 1.5,
+          "P": 1.3036130311382217,
+          "Ki_forma3": 0.5331179364388768,
+          "en_banda": false
+        },
+        {
+          "c": 2.0,
+          "P": 1.7381507081842955,
+          "Ki_forma3": 0.5809272908921478,
+          "en_banda": true
+        },
+        {
+          "c": 2.5,
+          "P": 2.1726883852303693,
+          "Ki_forma3": 0.6021784079491912,
+          "en_banda": true
+        },
+        {
+          "c": 3.0,
+          "P": 2.6072260622764434,
+          "Ki_forma3": 0.6113157044243067,
+          "en_banda": true
+        },
+        {
+          "c": 3.5,
+          "P": 3.041763739322517,
+          "Ki_forma3": 0.6151881837256523,
+          "en_banda": true
+        },
+        {
+          "c": 4.0,
+          "P": 3.476301416368591,
+          "Ki_forma3": 0.6168193358503106,
+          "en_banda": true
+        }
+      ],
+      "formas_sobre_rango_P_doc": {
+        "1": {
+          "min": 0.496524329692155,
+          "medio": 0.5547220042785269,
+          "max": 0.6172839506172839,
+          "en_banda_todo_rango": false
+        },
+        "2": {
+          "min": 0.4964865938430984,
+          "medio": 0.5546798454062019,
+          "max": 0.617237037037037,
+          "en_banda_todo_rango": false
+        },
+        "3": {
+          "min": 0.5714177673313631,
+          "medio": 0.5846622226781465,
+          "max": 0.5963721364598562,
+          "en_banda_todo_rango": true
+        }
+      },
+      "K_i_ruta_A": null,
+      "estado": "RUTA_A_BLOQUEADA_POR_C",
+      "motivo": "c = NO_SE (protocolo seccion 4). Xi medido; K_i por ruta A no afirmable sin c definido por una via de la seccion 4.4.",
+      "test_nulo_permutacion": {
+        "n_permutaciones": 10000,
+        "semilla": 20261202,
+        "p_valor": 0.0,
+        "xi_nulo_media": -0.00034424272543068463,
+        "xi_nulo_stdev": 0.017360671366663902,
+        "xi_nulo_p95_abs": 0.03383790846541333,
+        "xi_nulo_max_abs": 0.0641481319460345,
+        "percentil_xi_obs": 100.0
+      },
+      "archivo_sha256": "a0cc1054ea0a2d0abff974409d7481d0a876661dd12ce03f56122b9a051eed6a",
+      "archivo_local_verificado": "workspace/academico/mediciones/datos/silso_mensual.npy",
+      "verificacion": "workspace/libro_investigacion/verificacion_tres_series_pve01_2026-12-05.md (Trabajo 2): serie REAL, numeros reproducidos exactos, sin cambios vs v1.0"
+    },
+    {
+      "id": "CAMELS-OBIDOS",
+      "nombre": "Caudal Amazonas Obidos (ANA 17050001)",
+      "ruta": "A",
+      "variable": "streamflow_m3s",
+      "unidades": "m3/s",
+      "resolucion_temporal": "diaria",
+      "lag_pasos_90d": 90,
+      "fuente_primaria": "CAMELS-BR (ANA 17050001 Obidos), Zenodo 3964745",
+      "archivo_datos": "workspace/academico/tejido_2026-11-12/ronda_6/mediciones_a/datos/camels_br_17050001_obidos.txt",
+      "n": 17836,
+      "n_esperado": 17836,
+      "primera_fecha": "1970-01-01",
+      "ultima_fecha": "2018-10-31",
+      "media": 174579.74693799057,
+      "stdev": 52253.42463167567,
+      "min": 72380.0,
+      "max": 280566.406,
+      "Xi": 0.08382099941324521,
+      "Xi_lag1_control": 0.9996622907057259,
+      "Xi_lag2_control": 0.9989854792228273,
+      "P_c1_tau_1_ventana": 0.08382099941324521,
+      "P_c1_tau_90_dias": 7.543889947192069,
+      "c_rango_diagnostico_tau_1_ventana": [
+        19.326899122417423,
+        24.02739187194363
+      ],
+      "barrido_c_forma3_tau_1_ventana": [
+        {
+          "c": 0.5,
+          "P": 0.041910499706622605,
+          "Ki_forma3": 0.025885534698983626,
+          "en_banda": false
+        },
+        {
+          "c": 1.0,
+          "P": 0.08382099941324521,
+          "Ki_forma3": 0.05168039948632003,
+          "en_banda": false
+        },
+        {
+          "c": 1.5,
+          "P": 0.1257314991198678,
+          "Ki_forma3": 0.0772951903832419,
+          "en_banda": false
+        },
+        {
+          "c": 2.0,
+          "P": 0.16764199882649042,
+          "Ki_forma3": 0.10264299790164784,
+          "en_banda": false
+        },
+        {
+          "c": 2.5,
+          "P": 0.20955249853311303,
+          "Ki_forma3": 0.12764056273360883,
+          "en_banda": false
+        },
+        {
+          "c": 3.0,
+          "P": 0.2514629982397356,
+          "Ki_forma3": 0.15220932669954637,
+          "en_banda": false
+        },
+        {
+          "c": 3.5,
+          "P": 0.29337349794635825,
+          "Ki_forma3": 0.17627635216845108,
+          "en_banda": false
+        },
+        {
+          "c": 4.0,
+          "P": 0.33528399765298084,
+          "Ki_forma3": 0.1997750893446377,
+          "en_banda": false
+        }
+      ],
+      "formas_sobre_rango_P_doc": {
+        "1": {
+          "min": 0.496524329692155,
+          "medio": 0.5547220042785269,
+          "max": 0.6172839506172839,
+          "en_banda_todo_rango": false
+        },
+        "2": {
+          "min": 0.4964865938430984,
+          "medio": 0.5546798454062019,
+          "max": 0.617237037037037,
+          "en_banda_todo_rango": false
+        },
+        "3": {
+          "min": 0.5714177673313631,
+          "medio": 0.5846622226781465,
+          "max": 0.5963721364598562,
+          "en_banda_todo_rango": true
+        }
+      },
+      "K_i_ruta_A": null,
+      "estado": "RUTA_A_BLOQUEADA_POR_C",
+      "motivo": "c = NO_SE (protocolo seccion 4). Xi medido; K_i por ruta A no afirmable sin c definido por una via de la seccion 4.4.",
+      "test_nulo_permutacion": {
+        "n_permutaciones": 10000,
+        "semilla": 20261202,
+        "p_valor": 0.0,
+        "xi_nulo_media": -0.00020828372757220696,
+        "xi_nulo_stdev": 0.007415239855734474,
+        "xi_nulo_p95_abs": 0.014421408731636921,
+        "xi_nulo_max_abs": 0.02915534792970622,
+        "percentil_xi_obs": 100.0
+      },
+      "n_total_archivo": 18567,
+      "nota_ventana": "Ventana 1970-01-01..2018-10-31 del dataset (17.836 dias); el archivo completo tiene 18.567 dias desde 1968.",
+      "archivo_sha256": "a8a400b01347f1db6ca3ea14090efe1d59fca3625b860993f47f8e0a887d25a9",
+      "archivo_local_verificado": "workspace/academico/tejido_2026-11-12/ronda_6/mediciones_a/datos/camels_br_17050001_obidos.txt",
+      "verificacion": "workspace/libro_investigacion/verificacion_tres_series_pve01_2026-12-05.md (Trabajo 2): serie REAL, numeros reproducidos exactos, sin cambios vs v1.0"
+    }
+  ],
+  "ruta_A_no_validables": [
+    {
+      "nombre": "Clima global (NOAA GISTEMP)",
+      "archivo": "noaa_gistemp_global_1880-2026.csv",
+      "n_filas": 1,
+      "estado": "NO_VALIDABLE_RUTA_A",
+      "motivo": "Resumen de una fila, no serie temporal (n < 30)."
+    },
+    {
+      "nombre": "Noosfera (GDELT)",
+      "archivo": "gdelt_events_1979-2026.csv",
+      "n_filas": 1,
+      "estado": "NO_VALIDABLE_RUTA_A",
+      "motivo": "Resumen de una fila, no serie temporal (n < 30)."
+    },
+    {
+      "nombre": "Incendios globales (FIRMS, serie anual)",
+      "archivo": "firms_incendios_global_2000-2026.csv",
+      "n_filas": 1,
+      "estado": "NO_VALIDABLE_RUTA_A",
+      "motivo": "Resumen de una fila, no serie temporal (n < 30)."
+    }
+  ],
+  "ruta_B": {
+    "entradas": [
+      {
+        "sistema": "Chernozem Ucrania (WoSIS)",
+        "dominio": "suelo",
+        "D_f": 2.41,
+        "K_i_archivo": 0.596,
+        "K_i_ley": 0.5957520000000001,
+        "metodo_Df": "box_counting",
+        "fuente": "WoSIS",
+        "doi_url": "https://www.isric.org/explore/wosis",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/suelos/wosis_chernozem_ukraine_dbd1.13.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": true,
+        "en_banda_archivo": true,
+        "desviacion_archivo_vs_ley": 0.00024799999999991496,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Vertisol India (WoSIS)",
+        "dominio": "suelo",
+        "D_f": 2.1,
+        "K_i_archivo": 0.519,
+        "K_i_ley": 0.51912,
+        "metodo_Df": "box_counting",
+        "fuente": "WoSIS",
+        "doi_url": "https://www.isric.org/explore/wosis",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/suelos/wosis_vertisol_india_cec25.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.00012000000000000899,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Red Sea corales (KAUST)",
+        "dominio": "arrecife",
+        "D_f": 2.16,
+        "K_i_archivo": 0.534,
+        "K_i_ley": 0.5339520000000001,
+        "metodo_Df": "box_counting",
+        "fuente": "Roberts 2016",
+        "doi_url": "10.1016/j.marpolbul.2016.02.026",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/red_sea_kaust_roberts2016.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": 4.799999999993698e-05,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Caribe SE (Allen Atlas)",
+        "dominio": "arrecife",
+        "D_f": 2.08,
+        "K_i_archivo": 0.514,
+        "K_i_ley": 0.5141760000000001,
+        "metodo_Df": "box_counting",
+        "fuente": "Allen Coral Atlas",
+        "doi_url": "https://allencoralatlas.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/caribe_se_allen_atlas.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.000176000000000065,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Florida Reef Tract (NOAA)",
+        "dominio": "arrecife",
+        "D_f": 2.02,
+        "K_i_archivo": 0.499,
+        "K_i_ley": 0.499344,
+        "metodo_Df": "box_counting",
+        "fuente": "NOAA NCEI",
+        "doi_url": "https://www.ncei.noaa.gov/",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/florida_reef_noaa_ncei_0208322.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.00034400000000001096,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Jamaica (AGRRA)",
+        "dominio": "arrecife",
+        "D_f": 1.98,
+        "K_i_archivo": 0.489,
+        "K_i_ley": 0.489456,
+        "metodo_Df": "box_counting",
+        "fuente": "AGRRA",
+        "doi_url": "https://www.agrra.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/jamaica_agrra.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.00045600000000001195,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Persian Gulf (Aeby 2020)",
+        "dominio": "arrecife",
+        "D_f": 1.89,
+        "K_i_archivo": 0.467,
+        "K_i_ley": 0.46720799999999996,
+        "metodo_Df": "box_counting",
+        "fuente": "Aeby 2020",
+        "doi_url": "10.1007/s00338-020-01928-4",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/persian_gulf_aeby2020.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.00020799999999993046,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Palk Bay India (ZSI 2013)",
+        "dominio": "arrecife",
+        "D_f": 1.86,
+        "K_i_archivo": 0.46,
+        "K_i_ley": 0.45979200000000003,
+        "metodo_Df": "box_counting",
+        "fuente": "ZSI 2013",
+        "doi_url": "https://faunaofindia.nic.in/",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/palk_bay_zsi2013.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": 0.00020799999999998597,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "GBR Australia (AIMS)",
+        "dominio": "arrecife",
+        "D_f": 1.95,
+        "K_i_archivo": 0.482,
+        "K_i_ley": 0.48203999999999997,
+        "metodo_Df": "box_counting",
+        "fuente": "AIMS",
+        "doi_url": "10.25845/5cc64f29b35a1",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/gbr_aims_thompson2014.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -3.999999999998449e-05,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "American Samoa (NOAA PIFSC)",
+        "dominio": "arrecife",
+        "D_f": 1.93,
+        "K_i_archivo": 0.477,
+        "K_i_ley": 0.47709599999999996,
+        "metodo_Df": "box_counting",
+        "fuente": "NOAA PIFSC",
+        "doi_url": "10.7289/v59g5k30",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/american_samoa_noaa_pifsc.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -9.599999999998499e-05,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Fiji (WCS MACMON)",
+        "dominio": "arrecife",
+        "D_f": 1.96,
+        "K_i_archivo": 0.484,
+        "K_i_ley": 0.484512,
+        "metodo_Df": "box_counting",
+        "fuente": "WCS MACMON",
+        "doi_url": "https://fiji.wcs.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/fiji_wcs_macmon.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.0005120000000000124,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Biodiversidad flora (GBIF)",
+        "dominio": "biodiversidad",
+        "D_f": 2.31,
+        "K_i_archivo": 0.57,
+        "K_i_ley": 0.571032,
+        "metodo_Df": "box_counting",
+        "fuente": "GBIF 875M",
+        "doi_url": "https://www.gbif.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/biodiversidad/gbif_flora_875M_2026.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": true,
+        "en_banda_archivo": true,
+        "desviacion_archivo_vs_ley": -0.0010320000000000329,
+        "sigue_ley": false,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Microbioma humano (HMP2)",
+        "dominio": "microbioma",
+        "D_f": 2.5,
+        "K_i_archivo": 0.508,
+        "K_i_ley": 0.618,
+        "metodo_Df": "box_counting",
+        "fuente": "HMP2",
+        "doi_url": "https://hmpdacc.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/microbioma/hmp2_human_3150_metagenomes.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": true,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.10999999999999999,
+        "sigue_ley": false,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Suelo f\u00e9rtil global (SoilGrids)",
+        "dominio": "suelo",
+        "D_f": 2.05,
+        "K_i_archivo": 0.507,
+        "K_i_ley": 0.50676,
+        "metodo_Df": "box_counting",
+        "fuente": "SoilGrids",
+        "doi_url": "https://soilgrids.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/suelos/soilgrids_gsocseq_global.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": 0.00024000000000001798,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Incendios globales (NASA FIRMS)",
+        "dominio": "incendios",
+        "D_f": 1.49,
+        "K_i_archivo": 0.368,
+        "K_i_ley": 0.368328,
+        "metodo_Df": "box_counting",
+        "fuente": "NASA FIRMS",
+        "doi_url": "https://firms.modaps.eosdis.nasa.gov",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/clima/firms_incendios_global_2000-2026.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.00032799999999999496,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Clima global (NOAA GISTEMP)",
+        "dominio": "clima",
+        "D_f": 1.4,
+        "K_i_archivo": 0.346,
+        "K_i_ley": 0.34608,
+        "metodo_Df": "box_counting",
+        "fuente": "NOAA GISTEMP",
+        "doi_url": "https://data.giss.nasa.gov/gistemp",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/clima/noaa_gistemp_global_1880-2026.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -8.00000000000245e-05,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Noosfera (GDELT)",
+        "dominio": "noosfera",
+        "D_f": 1.48,
+        "K_i_archivo": 0.366,
+        "K_i_ley": 0.365856,
+        "metodo_Df": "box_counting",
+        "fuente": "GDELT",
+        "doi_url": "https://www.gdeltproject.org",
+        "fecha_calculo": "2026-06-11",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/noosfera/gdelt_events_1979-2026.csv",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": 0.00014399999999997748,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Rugosidad arrecifal GBR (GMRT)",
+        "dominio": "arrecife",
+        "D_f": 2.45,
+        "K_i_archivo": 0.606,
+        "K_i_ley": 0.6056400000000001,
+        "metodo_Df": "variograma",
+        "fuente": "GMRT",
+        "doi_url": "https://www.gmrt.org/services/GridServer?north=-10&south=-11&west=142&east=143&format=geotiff&layer=topo&resolution=high",
+        "fecha_calculo": "2026-11-11",
+        "fuente_archivo": "academico/inbox/mediciones/datos/gmrt_gbr_ventana_mar.npy",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": true,
+        "en_banda_archivo": true,
+        "desviacion_archivo_vs_ley": 0.00035999999999991594,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Superficie cortical (fsaverage6)",
+        "dominio": "biof\u00edsico",
+        "D_f": 2.24,
+        "K_i_archivo": 0.554,
+        "K_i_ley": 0.5537280000000001,
+        "metodo_Df": "box_counting",
+        "fuente": "fsaverage6 (nilearn/OSF)",
+        "doi_url": "https://osf.io/jzxyr/download",
+        "fecha_calculo": "2026-11-11",
+        "fuente_archivo": "academico/inbox/mediciones/datos/fsaverage6_pial_left_verts.npy",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": true,
+        "en_banda_archivo": true,
+        "desviacion_archivo_vs_ley": 0.00027199999999993896,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Cobertura forestal amaz\u00f3nica (Hansen)",
+        "dominio": "ecosistema",
+        "D_f": 2.83,
+        "K_i_archivo": 0.699,
+        "K_i_ley": 0.699576,
+        "metodo_Df": "variograma",
+        "fuente": "Hansen GFC 2023",
+        "doi_url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2023-v1.11/Hansen_GFC-2023-v1.11_treecover2000_00N_070W.tif",
+        "fecha_calculo": "2026-11-11",
+        "fuente_archivo": "academico/mediciones/datos/hansen_amazonia_ventana.npy",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.0005760000000000209,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Batimetr\u00eda arrecife fragmentado (GMRT Florida)",
+        "dominio": "arrecife",
+        "D_f": 2.23,
+        "K_i_archivo": 0.552,
+        "K_i_ley": 0.551256,
+        "metodo_Df": "variograma",
+        "fuente": "GMRT",
+        "doi_url": "https://www.gmrt.org/services/GridServer?north=25.5&south=24.5&west=-81.5&east=-80.5&format=geotiff&layer=topo&resolution=high",
+        "fecha_calculo": "2026-11-11",
+        "fuente_archivo": "academico/mediciones/datos/gmrt_florida_ventana.npy",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": true,
+        "en_banda_archivo": true,
+        "desviacion_archivo_vs_ley": 0.0007440000000000779,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Manchas solares (SILSO)",
+        "dominio": "clima",
+        "D_f": 1.44,
+        "K_i_archivo": 0.357,
+        "K_i_ley": 0.355968,
+        "metodo_Df": "box_counting",
+        "fuente": "SILSO",
+        "doi_url": "https://www.sidc.be/SILSO/DATA/SN_m_tot_V2.0.txt",
+        "fecha_calculo": "2026-11-11",
+        "fuente_archivo": "academico/mediciones/datos/silso_mensual.npy",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": 0.0010319999999999774,
+        "sigue_ley": false,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Red fluvial amaz\u00f3nica (HydroRIVERS)",
+        "dominio": "ecosistema",
+        "D_f": 1.89,
+        "K_i_archivo": 0.467,
+        "K_i_ley": 0.46720799999999996,
+        "metodo_Df": "box_counting",
+        "fuente": "HydroSHEDS/HydroRIVERS",
+        "doi_url": "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_sa_shp.zip",
+        "fecha_calculo": "2026-11-11",
+        "fuente_archivo": "academico/mediciones/datos/hydrorivers_amazonia_mascara.npy",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.00020799999999993046,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Caudal Amazonas \u00d3bidos (ANA/CAMELS-BR)",
+        "dominio": "ecosistema",
+        "D_f": 1.0539,
+        "K_i_archivo": 0.261,
+        "K_i_ley": 0.26052408,
+        "metodo_Df": "variograma",
+        "fuente": "CAMELS-BR (ANA 17050001 \u00d3bidos)",
+        "doi_url": "https://zenodo.org/records/3964745",
+        "fecha_calculo": "2026-11-13",
+        "fuente_archivo": "academico/tejido_2026-11-12/ronda_6/mediciones_a/datos/camels_br_17050001_obidos.txt",
+        "origen_entrada": "dataset_local_canonico",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": 0.00047592000000001855,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Biodiversidad fauna (GBIF)",
+        "dominio": "biodiversidad",
+        "D_f": 2.2,
+        "K_i_archivo": 0.543,
+        "K_i_ley": 0.5438400000000001,
+        "metodo_Df": "box_counting (segun CSV)",
+        "fuente": "GBIF 875M",
+        "doi_url": "",
+        "fecha_calculo": "2026-06-04",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/biodiversidad/gbif_fauna_875M_2026.csv",
+        "origen_entrada": "zip_v12_csv_extra",
+        "n_filas_csv": 1,
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.0008400000000000629,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Agregado arrecifes (reef_conteos)",
+        "dominio": "arrecife",
+        "D_f": 1.6,
+        "K_i_archivo": 0.596,
+        "K_i_ley": 0.39552000000000004,
+        "metodo_Df": "box_counting (segun CSV)",
+        "fuente": "Allen Coral Atlas",
+        "doi_url": "",
+        "fecha_calculo": "2026-06-04",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/corales/reef_conteos_miu.csv",
+        "origen_entrada": "zip_v12_csv_extra",
+        "n_filas_csv": 1,
+        "en_banda_ley": false,
+        "en_banda_archivo": true,
+        "desviacion_archivo_vs_ley": 0.20047999999999994,
+        "sigue_ley": false,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Incendios globales FIRMS (box-counting espacial)",
+        "dominio": "incendios",
+        "D_f": 1.9690764062597914,
+        "K_i_archivo": 0.375,
+        "K_i_ley": 0.48675568762742044,
+        "metodo_Df": "box_counting (segun CSV)",
+        "fuente": "NASA FIRMS",
+        "doi_url": "",
+        "fecha_calculo": "2026-06-04",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/clima/firms_df_Ki.csv",
+        "origen_entrada": "zip_v12_csv_extra",
+        "n_filas_csv": 1,
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.11175568762742044,
+        "sigue_ley": false,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "Incendios globales FIRMS (raster out_tif)",
+        "dominio": "incendios",
+        "D_f": 2.0,
+        "K_i_archivo": 0.375,
+        "K_i_ley": 0.4944,
+        "metodo_Df": "raster FIRMS_FRP_MW 2020 (D_f estampado)",
+        "fuente": "NASA FIRMS",
+        "doi_url": "",
+        "fecha_calculo": "2026-06-04",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/raster/out_tif_data.csv",
+        "origen_entrada": "zip_v12_stream_sin_extraer",
+        "nota": "4.794.318 filas (x, y, value); D_f/K_i estampados en todas",
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -0.1194,
+        "sigue_ley": false,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      },
+      {
+        "sistema": "CO2 Mauna Loa (NOAA GML)",
+        "dominio": "clima",
+        "D_f": 1.4,
+        "K_i_archivo": 0.346,
+        "K_i_ley": 0.34608,
+        "metodo_Df": "box_counting (segun CSV; mismo D_f que nodo Clima)",
+        "fuente": "NOAA GML",
+        "doi_url": "",
+        "fecha_calculo": "2026-06-04",
+        "fuente_archivo": "Jaime393/MIU/MIU_V12.0_FINAL/nodos/clima/noaa_co2_maunaloa_1958-2026.csv",
+        "origen_entrada": "zip_v12_csv_extra",
+        "n_filas_csv": 801,
+        "en_banda_ley": false,
+        "en_banda_archivo": false,
+        "desviacion_archivo_vs_ley": -8.00000000000245e-05,
+        "sigue_ley": true,
+        "estado": "MEDIDO_POR_Df",
+        "advertencia": "Ruta B = consistencia interna, no validacion independiente: K_i = 0.2472*D_f es la propia ley reescrita (protocolo seccion 6.2)."
+      }
+    ],
+    "excluidos": [
+      {
+        "nodo": "Microt\u00fabulos (PDB 3J6F)",
+        "motivo": "NO_VALIDABLE: valor de oraculo sin archivo de datos",
+        "nota": "CONFIRMADO_ORACULO: oraculo-v8.json:5498,5503,5509,6773,7269,7798 (sha256:4318fb888f7e5f9241d31bf42058a88ba85a682df83409b1e426f44256505889); valor presente en 6 l\u00edneas; re-medici\u00f3n 3J6F: 1.77\u20132.22; or"
+      },
+      {
+        "nodo": "Manglares GMW (14.8 Mha)",
+        "motivo": "RETIRADO_2026-11-25_Q40",
+        "nota": "RETIRADO_2026-11-25_Q40: d_f 2.28 y k_i 0.563 retirados como medida - artefacto (Q34+Q37: fila CSV unica jun-2026 con DOI_URL literal \"GMW DOI\", sin script/raster/derivacion; GMW publica extension, no"
+      },
+      {
+        "nodo": "GBR Seagrass (TropWATER)",
+        "motivo": "NO_VALIDABLE: sin archivo de datos en disco (eAtlas 1.99 vs oraculo 2.03 sin resolver)",
+        "nota": "CONFIRMADO_RED: eAtlas 1.99; or\u00e1culo 2.03 (oraculo-v8.json:6773,7798, sha256:4318fb888f7e5f9241d31bf42058a88ba85a682df83409b1e426f44256505889); valor presente en 2 l\u00edneas; dif. 0.04"
+      },
+      {
+        "nodo": "Turbera Glen Carron (PANGAEA)",
+        "motivo": "NO_VALIDABLE: valor de oraculo sin archivo de datos",
+        "nota": "CONFIRMADO_ORACULO: oraculo-v8.json:3928,5503,5509,7269,7798 (sha256:4318fb888f7e5f9241d31bf42058a88ba85a682df83409b1e426f44256505889); valor presente en 5 l\u00edneas; re-medici\u00f3n PANGAEA 927872: DFA 0.62"
+      },
+      {
+        "nodo": "Seagrass global (VLIZ)",
+        "motivo": "NO_VALIDABLE: valor de oraculo sin archivo de datos",
+        "nota": "CONFIRMADO_ORACULO: oraculo-v8.json:3928,5498,5503,5509 (sha256:4318fb888f7e5f9241d31bf42058a88ba85a682df83409b1e426f44256505889); valor presente en 4 l\u00edneas; UNEP-WCMC inalcanzable; or\u00e1culo 1.76"
+      },
+      {
+        "nodo": "CMB (Planck 2018)",
+        "motivo": "NO_VALIDABLE: valor de oraculo sin archivo de datos",
+        "nota": "CONFIRMADO_ORACULO: oraculo-v8.json:69 (sha256:4318fb888f7e5f9241d31bf42058a88ba85a682df83409b1e426f44256505889); valor presente en 11 l\u00edneas; Planck FITS no descargable; or\u00e1culo 2.305"
+      }
+    ],
+    "test_nulo": {
+      "n_sistemas": 29,
+      "n_permutaciones": 10000,
+      "semilla": 20261202,
+      "pendiente_OLS_con_intercepto": 0.21445762258734613,
+      "intercepto_OLS": 0.05931574794645838,
+      "R2_OLS": 0.7249754676893536,
+      "pendiente_por_origen": 0.24359791723342866,
+      "pendiente_teorica": 0.2472,
+      "distancia_pendiente_real_a_teorica": 0.0036020827665713406,
+      "p_valor": 0.0,
+      "pendiente_perm_media": 0.23578960025713433,
+      "pendiente_perm_stdev": 0.0017398094018543477,
+      "advertencia": "K_i_archivo es 0.2472*D_f por construccion en la mayoria de entradas: el test mide consistencia interna, no confirmacion independiente."
+    }
+  },
+  "resumen": {
+    "ruta_A_series_medidas": 4,
+    "ruta_A_bloqueadas_por_c": 4,
+    "ruta_A_Ki_afirmables": 0,
+    "ruta_A_no_validables": 3,
+    "ruta_B_entradas": 29,
+    "ruta_B_sistemas_distintos": 26,
+    "ruta_B_excluidos": 6,
+    "ruta_B_en_banda_ley": 6,
+    "ruta_B_en_banda_archivo": 6,
+    "ruta_B_no_siguen_ley": [
+      "Biodiversidad flora (GBIF)",
+      "Microbioma humano (HMP2)",
+      "Manchas solares (SILSO)",
+      "Agregado arrecifes (reef_conteos)",
+      "Incendios globales FIRMS (box-counting espacial)",
+      "Incendios globales FIRMS (raster out_tif)"
+    ],
+    "sistemas_validados_PVE01": 0,
+    "nota_N": "N real validado por PVE-01 (seccion 7.3): 0. 26 sistemas MEDIDOS_POR_Df (ruta B, consistencia interna, no validacion independiente); 4 series con Xi medido por ruta A, bloqueadas en c."
+  },
+  "version": "v2.0 (2026-12-05)",
+  "corrige": "v1.0 enterrada: fila GRACE reconstruida desde el archivo oficial TN-14; CO2/SILSO/Obidos verificados reales, sin cambios",
+  "fuente_correccion": "workspace/libro_investigacion/correccion_fila_grace_oficial_2026-12-05.md",
+  "nota_test_nulo_grace": "Con el dato oficial, el test nulo de GRACE ya no da p=0.0: p=0.0641 (percentil 93.59), no supera el umbral por defecto p<0.01 del protocolo \u00a77.3. Ver trabajo_real_pve01_v2_2026-12-05.md \u00a73.4."
+}
