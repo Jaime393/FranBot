@@ -62,7 +62,7 @@ La verificación independiente del JSON v2.0 encontró dos manchas que no tocan 
 - **CO₂, etiquetas de fecha:** `primera_fecha` "1959-00" → "1959-08"; `ultima_fecha` "2026-800" → "2026-04". El rango correcto (ago 1959–abr 2026, 801 meses) está en `verificacion_tres_series_pve01_2026-12-05.md` §1.2. Solo las etiquetas; los valores no se tocan. (Mismo defecto declarado de la v1.0.)
 - **GRACE, controles lag 1/lag 2:** `Xi_lag1_control` 0.7906 → 0.7836; `Xi_lag2_control` 0.4338 → 0.4351. Los valores viejos eran los publicados del art. 92; los nuevos son los recomputados con la receta canónica del protocolo v2.0 §5.2 (lag 1 calendario 0.7836293048816858; lag 2 0.4351070795487708; script `q_verify_grace_v2.py`). `Xi_lag4_control_publicado` (−0.1111) se queda: es el valor publicado y lleva su etiqueta.
 - **Re-verificación tras el arreglo:** los cuatro Ξ quedan idénticos (GRACE 0.1203 publicado; CO₂ 0.7909293571725949; SILSO 0.8690753540921478; Óbidos lag-90 0.08382099941324521 — recomputados desde los crudos, diffs ≤6e-16) y el resto del JSON no cambia.
-- **Nuevo sha256 del JSON:** `cb9f10e9a1c296a142004f9f8661ba28bb5df9d6a50e0a894cd35453d14c6b59` (antes `1723113c604a6eb1df9e358682b4ca10c84f9a9d2f79acfaada11d7a7ad86537`; tamaño sin cambio, 61.189 B). La lista de subida lleva el sha nuevo.
+- **Nuevo sha256 del JSON:** `cb9f10e9a1c296a142004f9f8661ba28bb5df9d6a50e0a894cd35453d14c6b59` (antes `1723113c604a6eb1df9e358682b4ca10c84f9a9d2f79acfaada11d7a7ad86537`; tamaño 61.188 B, un byte menos que los 61.189 B originales porque "2026-800" → "2026-04" acorta un carácter). La lista de subida lleva el sha nuevo.
 
 ## 3. Qué archivos toca la corrección
 
@@ -101,7 +101,7 @@ Esta nota se fusiona en el addendum del manifiesto de variables temporales cuand
 | Archivo | Tamaño | sha256 | Destino propuesto |
 |---|---|---|---|
 | `sondeo-vivo-2026-11-24/libro_investigacion/pve01_nuevo_protocolo_v2_2026-12-05.md` | 50.238 B | `e725199cdb2d2c665f507799c316521e29d35070545cab1c629462740b627975` | Drive + GitHub |
-| `sondeo-vivo-2026-11-24/libro_investigacion/pve01_resultados_v2_2026-12-05.json` | 61.189 B | `cb9f10e9a1c296a142004f9f8661ba28bb5df9d6a50e0a894cd35453d14c6b59` | Drive + GitHub |
+| `sondeo-vivo-2026-11-24/libro_investigacion/pve01_resultados_v2_2026-12-05.json` | 61.188 B | `cb9f10e9a1c296a142004f9f8661ba28bb5df9d6a50e0a894cd35453d14c6b59` | Drive + GitHub |
 | `sondeo-vivo-2026-11-24/libro_investigacion/trabajo_real_pve01_v2_2026-12-05.md` | 35.979 B | `61ad233e1430f9b29eccdfc18c249bb067fb1398500b0a0ffbd53aa06c98ee59` | Drive + GitHub |
 | `sondeo-vivo-2026-11-24/libro_investigacion/pve01_registro_correccion_grace_2026-12-05.md` (esta nota) | 12.795 B (*) | `88b4cae25d43cfd5a70442f0597ada47adb8d0a54f948415b1b54d4cc2e32f38` (*) | Drive + GitHub |
 
