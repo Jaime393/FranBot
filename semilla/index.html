@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FranBot Semilla</title>
+<link rel="manifest" href="manifest.json">
+<style>body{font-family:system-ui;background:#0a0a0b;color:#eee;max-width:720px;margin:2rem auto;padding:0 1rem}input{padding:.6rem}button{padding:.6rem 1rem}#log div{margin:.8rem 0}.q{color:#a3ff12}small{color:#999}</style>
+</head><body>
+<h1>🌱 FranBot Semilla</h1>
+<p>Offline, sin claves. Si no sabe, dice NO SÉ. <small id="estado"></small></p>
+<div id="log"></div>
+<input id="q" placeholder="Pregunta…" autofocus style="width:70%">
+<button id="b">Enviar</button>
+<p><label>Alimentar (JSON/JSONL/TSV, fusión verificada): <input type="file" id="archivo" accept=".json,.jsonl,.tsv,.txt"></label>
+<button id="exportar">Exportar pares</button></p>
+<script type="module">
+import { crearOraculo, fusionVerificada, parsearPares } from "./semilla.js";
+import { PARES_SEMILLA } from "./datos.js";
+import { crearPersistenciaIDB } from "./persistencia.js";
+const persistencia = crearPersistenciaIDB();
+let pares = [...PARES_SEMILLA], oraculo = crearOraculo(pares);
+const log = document.getElementById("log"), q = document.getElementById("q"), estado = document.getElementById("estado");
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mostrarEstado = () => estado.textContent = `${pares.length} pares · persistencia: ${persistencia.tipo}`;
+try { const v = JSON.parse(localStorage.getItem("franbot-semilla-pares") || "[]");
+  if (v.length) pares = fusionVerificada(pares, v, {fuente:"localstorage"}).pares; } catch {}
+persistencia.cargar().then(async (g) => {
+  if (g.length) pares = fusionVerificada(pares, g, {fuente:"indexeddb"}).pares;
+  oraculo = crearOraculo(pares);
+  await persistencia.guardar(pares).catch(() => {}); mostrarEstado();
+}).catch(mostrarEstado);
+mostrarEstado();
+function enviar() {
+  const texto = q.value.trim(); if (!texto) return; q.value = "";
+  const r = oraculo.responder(texto);
+  log.innerHTML += `<div class="q">${esc(texto)}</div><div>${esc(r.texto)}${r.fuente ? ` <small>(${esc(r.fuente)}, ${r.score.toFixed(2)})</small>` : ""}</div>`;
+}
+document.getElementById("b").onclick = enviar;
+q.onkeydown = (e) => { if (e.key === "Enter") enviar(); };
+document.getElementById("archivo").onchange = async (e) => {
+  const archivo = e.target.files[0]; if (!archivo) return;
+  const r = fusionVerificada(pares, parsearPares(await archivo.text()), {fuente: archivo.name});
+  pares = r.pares; oraculo = crearOraculo(pares);
+  await persistencia.guardar(pares).catch(() => {}); mostrarEstado();
+  log.innerHTML += `<div><small>Fusión verificada de ${esc(archivo.name)}: +${r.agregados} nuevos, ${r.duplicados} duplicados, ${r.conflictos.length} conflictos sin pisar, ${r.rechazados.length} en cuarentena.</small></div>`;
+};
+document.getElementById("exportar").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(oraculo.exportar(), null, 2)], {type:"application/json"}));
+  a.download = "franbot-semilla-pares.json"; a.click(); URL.revokeObjectURL(a.href);
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+</script></body></html>
